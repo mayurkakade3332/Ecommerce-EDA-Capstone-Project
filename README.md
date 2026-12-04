@@ -66,6 +66,25 @@ The project helps understand e-commerce business
 performance through data cleaning, visualization
 and business analysis.
 
+
+## Project Visualizations
+
+### Category Revenue Analysis
+![Category Revenue](visualizations/category_revenue.png)
+
+### Return Analysis
+![Return Analysis](visualizations/return_analysis.png)
+
+### Payment Mode Analysis
+![Payment Analysis](visualizations/payment_analysis.png)
+
+### Monthly Revenue Analysis
+![Monthly Revenue](visualizations/monthly_revenue.png)
+
+### Customer Segmentation
+![Customer Segment](visualizations/customer_segment.png)
+
+
 ## Author
 Mayur Kakade
 
