@@ -85,6 +85,19 @@ and business analysis.
 ![Customer Segment](visualizations/customer_segment.png)
 
 
+
+## Dataset
+
+- Original dataset: 2,030,000 records
+- Sample dataset: 1,000 cleaned records
+- File format: CSV
+
+The complete dataset is not uploaded due to its size
+and potential data-sharing restrictions.
+
+[View Sample Dataset](data/sample_data.csv)
+
+
 ## Author
 Mayur Kakade
 
