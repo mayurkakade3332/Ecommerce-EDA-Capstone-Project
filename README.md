@@ -98,6 +98,14 @@ and potential data-sharing restrictions.
 [View Sample Dataset](data/sample_data.csv)
 
 
+## Project Report
+
+The project report includes data cleaning methodology,
+data quality analysis, visualizations, business insights
+and recommendations.
+
+[Download EDA Report](reports/EDA_Final_Report.docx)
+
 ## Author
 Mayur Kakade
 
